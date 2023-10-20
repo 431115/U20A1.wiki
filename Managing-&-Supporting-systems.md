@@ -109,7 +109,7 @@ Contingency planning is important for ensuring that any major problems can be ad
 System information and monitoring tools are important for keeping track of what is going on with the system and what is running on it. Remote access tools are important for accessing a computer from a different location, allowing you to make changes to your files anywhere. Server virtualisation is important for creating a virtual server and testing things on it without having to worry about breaking anything on the physical server.
 
 ## Conclusion.
-In conclusion, there is a lot of things that you need to think about but all of them make major impact on the system and how it runs. If you miss anyone them, it could lead to things breaking and not working properly, so it is important to think about all of them and make sure that everyone runs smoothly, secure and perform as you expected.
+In conclusion, there is a lot of things that you need to think about but all of them make major impact on the system and how it runs. If you miss any of them, it could lead to things breaking and not working properly, so it is important to think about all three of them and make sure that everything runs smoothly, secure and perform as you expected.
 
 
 
