@@ -1,6 +1,6 @@
 # live systems Management.
 ## Configuring systems to support users and  application and, secure the system.
-configuring systems to support users and applications and secure the system is a very important part of live system management. This is because if the system is not configured correctly, it can lead to security breaches, data loss, and other problems. Like for example if you have a server that is not configured correctly, it can lead to a security breach, causing a bunch of problems.
+Configuring systems to support users and applications and secure the system is a very important part of live system management. This is because if the system is not configured correctly, it can lead to security breaches, data loss, and other problems. Like for example if you have a server that is not configured correctly, it can lead to a security breach, causing a bunch of unforeseen problems.
 
 ## Providing technical support to users.
 Providing technical support to users is a very important part of live system management. This is because if the users do not know how to use the system, they will not be able to use it and if something ends up breaking they will not know how to fix it. This is why it is important to provide technical support to users. For example if you don't have technical support then the user will have to wait a long period of time for the problem to be fixed or to try to fix it them self which can lead to more problems.
@@ -29,7 +29,7 @@ Reasons to use antivirus:
 4. To prevent viruses from deleting/encrypting your files.
 5. To prevent viruses from slowing down your computer.
 
-Microsoft windows comes with its own antivirus called windows defender, but its still better to use a third party antivirus like Avast because it simple to use and also detects more viruses than windows defender at the rate of 99.5% Avast compared 95.9% Windows defender according to [Avasts official website](https://www.avast.com/c-is-windows-defender-enough#:~:text=An%20AV%2DComparatives%20malware%20test,96.3%25%20to%20Microsoft's%2095.9%25.). Although the difference is not that big it is still has a massive impact.
+Microsoft windows comes with its own antivirus called windows defender, but its still a better idea to use a third party antivirus like Avast because it has more features and is a lot simpler to use and also detects more viruses than windows defender at the rate of 96.3% Avast compared 95.9% Windows defender according to [Avasts official website](https://www.avast.com/c-is-windows-defender-enough#:~:text=An%20AV%2DComparatives%20malware%20test,96.3%25%20to%20Microsoft's%2095.9%25.). Although the difference is not that big it is still has a massive impact.
 
 
 
@@ -109,7 +109,7 @@ Contingency planning is important for ensuring that any major problems can be ad
 System information and monitoring tools are important for keeping track of what is going on with the system and what is running on it. Remote access tools are important for accessing a computer from a different location, allowing you to make changes to your files anywhere. Server virtualisation is important for creating a virtual server and testing things on it without having to worry about breaking anything on the physical server.
 
 ## Conclusion.
-In conclusion, there is a lot of things that you need to think about but all of them make major impact on the system and how it runs. If you miss anyone them, it could lead to thing breaking and not working properly. So it is important to think about all of them and make sure that everyone runs smoothing and as you imagined.
+In conclusion, there is a lot of things that you need to think about but all of them make major impact on the system and how it runs. If you miss anyone them, it could lead to things breaking and not working properly, so it is important to think about all of them and make sure that everyone runs smoothly, secure and perform as you expected.
 
 
 
