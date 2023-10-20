@@ -108,9 +108,11 @@ Contingency planning is important for ensuring that any major problems can be ad
 ## System and network management tools.
 System information and monitoring tools are important for keeping track of what is going on with the system and what is running on it. Remote access tools are important for accessing a computer from a different location, allowing you to make changes to your files anywhere. Server virtualisation is important for creating a virtual server and testing things on it without having to worry about breaking anything on the physical server.
 
+## Impact on security.
+If you don't manage your users and there is a data breach it would be easier to find out how it happened and who did it because you will have a record of who was using the system and what they were doing with/on the system. Things like a firewall is very important because if one of the employees goes on a website they might reveal confidential information or download a virus that can lead to a lot of problems. Access control plays a very big part in security because you don't want to give access to sensitive data to people who don't need access to it, and if there is a data breach and you know who has access to what data is easier to find out who leaked the data. 
+
+## Impact on performance.
+Things that can impact the performance would be licence management because if you don't give your employees licences to software they might try to use pirated software which can cause damage to the system or they might use free software which can effect the time it takes to complete tasks and how the tasks turn out. One very important thing is drives because if you don't have drivers installed hardware may stop working entirely or may not work as intended like running very slow and taking up a lot of resources like CPU and RAM. Operating system updates are a crucial part of keeping the system running at peek performance because out dated operating systems can lead to bugs, glitch's, and security breaches.
+
 ## Conclusion.
-In conclusion, there is a lot of things that you need to think about but all of them make major impact on the system and how it runs. If you miss any of them, it could lead to things breaking and not working properly, so it is important to think about all three of them and make sure that everything runs smoothly, secure and perform as you expected.
-
-
-
-
+In conclusion, there is a lot of things that you need to think about but all of them make major impact on the system and how it runs. If you miss any of them, it could lead to system crashes, the system running slow, data breaches, and other major problems, which is why its very important to make sure that you have everything set up correctly and that you are managing everything, because missing one thing can lead to unforeseen consequences.
